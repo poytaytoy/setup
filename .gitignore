@@ -1,0 +1,36 @@
+# Python Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+backend/env/
+backend/venv/
+backend/.pytest_cache/
+.env
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+frontend/.pnp*
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# IDEs and OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
